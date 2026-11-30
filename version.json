@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "minSupportedVersionCode": 1,
+  "versionName": "1.0.68-agent",
+  "notes": "加入强制更新检查。",
+  "downloadUrl": "https://github.com/xanb-ship-it/Nexa-Console/releases"
+}
